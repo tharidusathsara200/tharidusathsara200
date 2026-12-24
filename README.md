@@ -1,19 +1,21 @@
 <p align="center" ><img  src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 100px></p>
 <h1 align="center">Hi 👋, I'm Tharidu Sathsara</h1>
-<h3 align="center">Passionate IT Student | Exploring the Boundless World of Technology</h3>
+<h3 align="center">Software Engineering Undergraduate at Kingston University | Full-Stack Developer (MERN, Next.js)</h3>
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=Sathsara200&label=Profile%20views&color=0e75b6&style=flat" alt="Sathsara200" /> </p>
 
 <table align="center">
 <tr border="none">
 <td width="50%" align="left">
   
-- 🌱 I’m currently learning **Java Script**
+- Building an AI-powered herbal products e-commerce app for my final year project
 
-- 🧑‍🎓 I’m an Undergraduate at **Kingston University**
+- Creator of CalculatorDesks: https://www.calculatordesks.com
 
-- 💬 Ask me about **Java Script**
+- Working with React, Next.js, Node.js, Express and MongoDB
 
-- 📫 How to reach me **tharidusathsara200@gmail.com**
+- LinkedIn: https://www.linkedin.com/in/tharidusathsara
+
+- Email: tharidusathsara200@gmail.com
   
 
 </td>
@@ -52,8 +54,8 @@
 <p align="center">
   <a href="https://twitter.com/tharidusat38689" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="tharidusat38689" height="50" width="50" /></a>
 <a href="https://www.linkedin.com/in/tharidusathsara/" target="blank"><img align="center" src="https://github.com/tandpfun/skill-icons/blob/main/icons/LinkedIn.svg" alt="tharidusathsara" height="50" width="50" /></a>
-<a href="https://web.facebook.com/profile.php?id=61553134206093" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="kaveen dinethma" height="50" width="50" /></a>
-<a href="https://instagram.com/tharidu244" target="blank"><img align="center" src="https://www.edigitalagency.com.au/wp-content/uploads/new-Instagram-icon-png-full-colour.png" alt="kavee_dineth" height="50" width="50" /></a>
+<a href="https://web.facebook.com/profile.php?id=61553134206093" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Tharidu Sathsara on Facebook" height="50" width="50" /></a>
+<a href="https://instagram.com/tharidu244" target="blank"><img align="center" src="https://www.edigitalagency.com.au/wp-content/uploads/new-Instagram-icon-png-full-colour.png" alt="Tharidu Sathsara on Instagram" height="50" width="50" /></a>
 </p>
 
 ---
