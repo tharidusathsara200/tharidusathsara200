@@ -1,7 +1,7 @@
 <p align="center" ><img  src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 100px></p>
 <h1 align="center">Hi 👋, I'm Tharidu Sathsara</h1>
 <h3 align="center">Software Engineering Undergraduate at Kingston University | Full-Stack Developer (MERN, Next.js)</h3>
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=tharidusathsara&label=Profile%20views&color=0e75b6&style=flat" alt="tharidusathsara" /> </p>
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=tharidusathsara200&label=Profile%20views&color=0e75b6&style=flat" alt="tharidusathsara200" /> </p>
 
 <table align="center">
 <tr border="none">
@@ -13,7 +13,7 @@
 
 - Working with React, Next.js, Node.js, Express and MongoDB
 
-- LinkedIn: https://www.linkedin.com/in/tharidusathsara
+- LinkedIn: https://www.linkedin.com/in/tharidusathsara200
 
 - Email: tharidusathsara200@gmail.com
   
@@ -36,13 +36,13 @@
 <tr border="none">
 <td width="50%" align="center">
   
-  <img  align="center"  src="https://github-readme-stats.vercel.app/api?username=tharidusathsara&theme=dark&show_icons=true&count_private=true" />
+  <img  align="center"  src="https://github-readme-stats.vercel.app/api?username=tharidusathsara200&theme=dark&show_icons=true&count_private=true" />
   <br></br>
-<img src="https://github-readme-streak-stats.herokuapp.com?user=tharidusathsara&theme=dark" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=tharidusathsara200&theme=dark" alt="GitHub Streak" />
 </td>
 <td width="50%" align="center">
 
-  <img  align="center"  src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=tharidusathsara&theme=dark&hide_border=false&no-bg=true&no-frame=true&langs_count=10"/>
+  <img  align="center"  src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=tharidusathsara200&theme=dark&hide_border=false&no-bg=true&no-frame=true&langs_count=10"/>
   
   </td>
 </tr>
@@ -53,7 +53,7 @@
 <h3 align="center">Connect with me:</h3>
 <p align="center">
   <a href="https://twitter.com/tharidusat38689" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="tharidusat38689" height="50" width="50" /></a>
-<a href="https://www.linkedin.com/in/tharidusathsara/" target="blank"><img align="center" src="https://github.com/tandpfun/skill-icons/blob/main/icons/LinkedIn.svg" alt="tharidusathsara" height="50" width="50" /></a>
+<a href="https://www.linkedin.com/in/tharidusathsara200/" target="blank"><img align="center" src="https://github.com/tandpfun/skill-icons/blob/main/icons/LinkedIn.svg" alt="tharidusathsara200" height="50" width="50" /></a>
 <a href="https://www.facebook.com/tharidusathsara200" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Tharidu Sathsara on Facebook" height="50" width="50" /></a>
 <a href="https://instagram.com/tharidusathsara200" target="blank"><img align="center" src="https://www.edigitalagency.com.au/wp-content/uploads/new-Instagram-icon-png-full-colour.png" alt="Tharidu Sathsara on Instagram" height="50" width="50" /></a>
 </p>
